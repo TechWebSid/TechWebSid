@@ -14,7 +14,7 @@
 ---
 
 ## 🌟 About Me  
-- 🎓 MCA Student & Passionate Coder  
+- 🎓 Freelancer and owner of techwebsid.in
 - 💻 Specialized in **Frontend Development** (React, Next.js)  
 - ⚡ Skilled in **Fullstack Web Apps** using **Node.js, Express, MongoDB & MySQL**  
 - 🧩 Strong problem-solving skills & clean code practices  
